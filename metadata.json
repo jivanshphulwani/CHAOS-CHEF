@@ -1,0 +1,6 @@
+{
+  "name": "CHAOS CHEF",
+  "description": "A chaotic 3-player cooperative 3D cooking game where three players control one single chef together.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
